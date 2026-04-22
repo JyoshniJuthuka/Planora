@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Planora</h1>
+  <button id="themeBtn" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+  <!-- Subject Input -->
+  <div class="form-section">
+    <input type="text" id="subject" placeholder="Subject">
+    <input type="number" id="units" placeholder="Units">
+
+    <select id="priority">
+      <option value="High">High</option>
+      <option value="Medium">Medium</option>
+      <option value="Low">Low</option>
+    </select>
+
+    <button onclick="addSubject()">Add Subject</button>
+    <div id="messageBox" style="margin:10px 0; font-weight:bold;"></div>
+  </div>
+
+  <!-- Time Input -->
+  <div class="hours-section">
+    <input type="number" id="hours" placeholder="Hours per day">
+    <input type="number" id="days" placeholder="Days">
+    <input type="time" id="startTime">
+    <input type="time" id="endTime">
+
+    <button onclick="generateTimetable()">Generate Timetable</button>
+  </div>
+
+  <!-- Subjects List -->
+  <h2>Subjects</h2>
+  <ul id="subjects"></ul>
+
+  <!-- Progress -->
+  <h2>Progress</h2>
+  <div id="progressBar" style="width:100%;background:#ddd;height:20px;border-radius:10px;">
+    <div id="progress" style="height:100%;width:0%;background:green;border-radius:10px;"></div>
+  </div>
+
+  <!-- Timetable -->
+  <h2>Timetable</h2>
+  <div id="timetable"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
